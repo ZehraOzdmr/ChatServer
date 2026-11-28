@@ -74,7 +74,7 @@ public partial class Form1 : Form
         txtMessage = new TextBox
         {
             Location = new Point(12, 438),
-            Width = 498,
+            Width = 470,
             MaxLength = 500,
             Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right,
             PlaceholderText = "Mesajını yaz ve Enter'a bas"
@@ -82,8 +82,8 @@ public partial class Form1 : Form
         btnSend = new Button
         {
             Text = "Mesaj Gönder",
-            Location = new Point(520, 436),
-            Size = new Size(108, 28),
+            Location = new Point(490, 436),
+            Size = new Size(138, 28),
             Anchor = AnchorStyles.Bottom | AnchorStyles.Right
         };
 
