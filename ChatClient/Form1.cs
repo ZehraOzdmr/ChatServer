@@ -56,8 +56,8 @@ public partial class Form1 : Form
 
         // İkinci satır: düğmeler ve durum
         btnConnect = new Button { Text = "Bağlan", Location = new Point(12, 46), Size = new Size(90, 28) };
-        btnDisconnect = new Button { Text = "Kes", Location = new Point(110, 46), Size = new Size(90, 28) };
-        lblStatus = new Label { AutoSize = true, Location = new Point(215, 52) };
+        btnDisconnect = new Button { Text = "Bağlantıyı Kes", Location = new Point(110, 46), Size = new Size(120, 28) };
+        lblStatus = new Label { AutoSize = true, Location = new Point(245, 52) };
 
         // Sohbet alanı (salt okunur, renkli satırlar için RichTextBox)
         rtbChat = new RichTextBox
@@ -74,16 +74,16 @@ public partial class Form1 : Form
         txtMessage = new TextBox
         {
             Location = new Point(12, 438),
-            Width = 520,
+            Width = 498,
             MaxLength = 500,
             Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right,
             PlaceholderText = "Mesajını yaz ve Enter'a bas"
         };
         btnSend = new Button
         {
-            Text = "Gönder",
-            Location = new Point(540, 436),
-            Size = new Size(88, 28),
+            Text = "Mesaj Gönder",
+            Location = new Point(520, 436),
+            Size = new Size(108, 28),
             Anchor = AnchorStyles.Bottom | AnchorStyles.Right
         };
 
@@ -176,7 +176,7 @@ public partial class Form1 : Form
         if (e.KeyCode == Keys.Enter)
         {
             e.SuppressKeyPress = true;   // Enter'a basınca "ding" sesi çıkmasın
-            btnSend.PerformClick();      // Gönder düğmesine basılmış gibi çalıştır
+            btnSend.PerformClick();      // Mesaj Gönder düğmesine basılmış gibi çalıştır
         }
     }
 
